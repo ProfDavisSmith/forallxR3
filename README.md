@@ -1,4 +1,5 @@
-# forallx R<sup>3</sup>
+# forallx: R<sup>3</sup>
+<img style="background-image;width:1020px;height:400px" src="https://github.com/ProfDavisSmith/forallxR3/blob/main/assets/forallx-coverart-full.svg" align="center"/><BR right/>
 ## Description
 
 This is a complete and open textbook for formal logic. Formal logic, as a field, is a subdiscipline within Philosophy which studies the relationship between assumptions
